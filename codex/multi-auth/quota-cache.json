@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "byAccountId": {
+    "org-sample-personal": {
+      "updatedAt": 1783579836000,
+      "status": 200,
+      "model": "gpt-5.3-codex",
+      "planType": "plus",
+      "primary": {
+        "usedPercent": 37,
+        "windowMinutes": 300,
+        "resetAtMs": 1783589436000
+      },
+      "secondary": {
+        "usedPercent": 61,
+        "windowMinutes": 10080,
+        "resetAtMs": 1783867836000
+      }
+    },
+    "org-sample-work": {
+      "updatedAt": 1783579836000,
+      "status": 200,
+      "model": "gpt-5.3-codex",
+      "planType": "plus",
+      "primary": {
+        "usedPercent": 12,
+        "windowMinutes": 300,
+        "resetAtMs": 1783589436000
+      },
+      "secondary": {
+        "usedPercent": 28,
+        "windowMinutes": 10080,
+        "resetAtMs": 1783867836000
+      }
+    }
+  }
+}

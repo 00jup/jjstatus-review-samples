@@ -1,0 +1,5 @@
+{"timestamp":"2026-07-09T10:00:00.000Z","type":"turn_context","payload":{"type":"turn_context","model":"gpt-5.3-codex"}}
+{"timestamp":"2026-07-09T10:05:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":7256},"last_token_usage":{"total_tokens":7256}}}}
+{"timestamp":"2026-07-09T10:10:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":10419},"last_token_usage":{"total_tokens":3163}}}}
+{"timestamp":"2026-07-09T10:15:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":13854},"last_token_usage":{"total_tokens":3435}}}}
+{"timestamp":"2026-07-09T10:20:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":16317},"last_token_usage":{"total_tokens":2463}}}}

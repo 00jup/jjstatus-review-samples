@@ -1,0 +1,7 @@
+{"timestamp":"2026-06-13T10:00:00.000Z","type":"turn_context","payload":{"type":"turn_context","model":"gpt-5.3-codex"}}
+{"timestamp":"2026-06-13T10:05:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":2903},"last_token_usage":{"total_tokens":2903}}}}
+{"timestamp":"2026-06-13T10:10:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":11301},"last_token_usage":{"total_tokens":8398}}}}
+{"timestamp":"2026-06-13T10:15:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":16745},"last_token_usage":{"total_tokens":5444}}}}
+{"timestamp":"2026-06-13T10:20:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":17731},"last_token_usage":{"total_tokens":986}}}}
+{"timestamp":"2026-06-13T10:25:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":20324},"last_token_usage":{"total_tokens":2593}}}}
+{"timestamp":"2026-06-13T10:30:00.000Z","type":"event_msg","payload":{"type":"token_count","info":{"total_token_usage":{"total_tokens":23760},"last_token_usage":{"total_tokens":3436}}}}
